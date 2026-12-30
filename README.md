@@ -106,6 +106,6 @@ The application manages employee information such as:
 
 ## Author
 
-**Anjum Meher**
+**Muskina Banu**
 
 **SAP ABAP | SAP RAP | ABAP on HANA**
